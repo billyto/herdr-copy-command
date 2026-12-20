@@ -1,0 +1,6 @@
+{
+  "place": "none",
+  "title": "Copy command",
+  "overlay": { "width": 460, "height": 340 },
+  "palette": [{ "title": "Copy a command from this terminal", "command": "mod.open", "args": { "name": "copy-command" }, "words": "clipboard shell" }]
+}
